@@ -21,10 +21,10 @@ Alternatively you can provide a single `DATABASE_URL` environment variable (for 
 ```bash
 cd backend
 npm install
-# .env already configured with:
-# DB_PASSWORD=2104
-# SMTP_USER=alainrichard2009@gmail.com
-# SMTP_PASS=pojy jbbw euhd ntky
+# Copy the environment template and provide your own secrets:
+# DB_PASSWORD=<your-database-password>
+# SMTP_USER=<your-smtp-username>
+# SMTP_PASS=<your-smtp-app-password>
 npm run dev
 # Runs on http://localhost:5000
 ```
