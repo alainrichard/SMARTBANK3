@@ -1,4 +1,6 @@
-# SmartBank AI — v4.0 (Next.js + Express + Python AI)
+# SmartBank AI
+
+A full-stack banking prototype for exploring transaction monitoring, loan workflows, and role-based operations. The web application supports English, French, and Kinyarwanda.
 
 ## Stack
 - **Frontend**: Next.js 14 (App Router, TypeScript, Tailwind CSS)
@@ -46,7 +48,10 @@ npm run dev
 # Runs on http://localhost:3000
 ```
 
-## Demo Accounts
+## Local demo accounts
+
+These accounts are for local demonstration environments only.
+
 | Role | Email | Password |
 |------|-------|----------|
 | Super Admin | admin@smartbank.rw | Admin@123456 |
@@ -78,7 +83,7 @@ This repository includes a GitHub Actions workflow that builds the Next.js front
 Preferred local setup uses Docker Compose (Postgres + backend + ai). If Docker Desktop is installed, run:
 
 ```powershell
-cd "d:\my projects\smartbank3"
+# Run from the repository root.
 docker compose up -d postgres
 ```
 
